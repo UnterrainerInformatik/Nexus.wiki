@@ -8,7 +8,7 @@ Every contribution, be it big or small, is welcome!
 
 Nexus is a cross-platform project you can use in games running on Windows, Linux, iOS or Android.
 
-Nexus itself is written in C# using cross-platform libraries.
+Nexus is written in C# using cross-platform libraries.
 
 Nexus consists of:
 
