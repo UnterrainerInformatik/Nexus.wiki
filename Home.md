@@ -19,4 +19,4 @@ Nexus consists of:
 
 Nexus is open-source! It will stay open-source and we will never charge you for anything!
 
-Nexus is licensed under the [Unlicense](https://github.com/guFalcon/Nexus/blob/master/LICENSE).
+Nexus is licensed under the [Unlicense](https://github.com/UnterrainerInformatik/Nexus/blob/master/LICENSE).

@@ -5,4 +5,4 @@ It listens to the appropriate ports depending on the used wrapper and delegates 
 
 
 
-![Architecture](https://raw.githubusercontent.com/wiki/guFalcon/Nexus/Nexus%20-%20Architecture.png)
+![Architecture](https://raw.githubusercontent.com/wiki/UnterrainerInformatik/Nexus/Nexus%20-%20Architecture.png)
