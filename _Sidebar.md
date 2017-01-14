@@ -1,5 +1,5 @@
 * [Home](https://github.com/guFalcon/Nexus/wiki)
 * [Architecture](https://github.com/guFalcon/Nexus/wiki/Architecture)
 * [Capabilities](https://github.com/guFalcon/Nexus/wiki/Capabilities)
-** [Client](https://github.com/guFalcon/Nexus/wiki/Client)
-** [Server](https://github.com/guFalcon/Nexus/wiki/Server)
+* * [Client](https://github.com/guFalcon/Nexus/wiki/Client)
+* * [Server](https://github.com/guFalcon/Nexus/wiki/Server)
